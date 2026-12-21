@@ -11,7 +11,7 @@ if ($proc) { $proc | Stop-Process -Force }
 function setprefs([string]$path, [hashtable]$prefs) {
     $lines = [System.Collections.Generic.List[string]]::new()
     if (Test-Path $path) {
-        foreach ($line in Get-Content $path) {
+        foreach ($line in Get-Content $path -Encoding UTF8) {
             if ($line -ne '') { [void]$lines.Add($line) }
         }
     }
@@ -31,7 +31,7 @@ function setprefs([string]$path, [hashtable]$prefs) {
             [void]$lines.Add($entry)
         }
     }
-    Set-Content -Path $path -Value $lines -Encoding UTF8
+    [System.IO.File]::WriteAllLines($path, $lines, [System.Text.UTF8Encoding]::new($false))
 }
 
 $global = @{
