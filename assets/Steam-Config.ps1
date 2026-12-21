@@ -1,5 +1,5 @@
 ﻿# Steam Configuration
-# Copyright (C) 2026 Noverse
+# (C) 2026 Noverse
 
 param([string[]]$paths)
 #[console]::Title = "Noverse Steam Configuration"

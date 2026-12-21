@@ -1,6 +1,6 @@
 #requires -RunAsAdministrator
 # LGHUB Toggle
-# Copyright (C) 2026 Noverse
+# (C) 2026 Noverse
 
 [console]::Title = "Noverse LGHUB Toggle"
 cls
