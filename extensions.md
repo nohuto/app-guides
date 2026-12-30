@@ -1,6 +1,6 @@
 # Browser Extensions
 
-Keep the amount of extensions to a minimum, don't use multiple ad-blockers. Also don't install extensions that have no actual use, e.g. "HTPPS Everywhere". Browers support that natively.
+Keep the amount of extensions to a minimum, don't use multiple ad-blockers. Also don't install extensions that have no actual use, e.g. "HTTPS Everywhere". Browsers support that natively.
 
 If you don't use uBO's functionality on a advanced way (only adding blocklists) rather use Brave Shields if using Brave.
 
@@ -14,7 +14,7 @@ Only needed whenever using userscripts (you can practically also use a userscrip
 
 Useful userscripts examples:
 - [TwitchAdSolutions](https://github.com/ryanbr/TwitchAdSolutions)
-- [YoutTube Sponsor Skipper](https://greasyfork.org/en/scripts/453320-simple-sponsor-skipper) (time saving)
+- [YouTube Sponsor Skipper](https://greasyfork.org/en/scripts/453320-simple-sponsor-skipper) (time saving)
 
 ### Password Manager [Firefox](https://addons.mozilla.org/en-US/firefox/addon/bitwarden-password-manager/) - [Chrome](https://chromewebstore.google.com/detail/bitwarden-password-manage/nngceckbapebfimnlniiiahkandclblb)
 

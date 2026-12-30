@@ -32,8 +32,8 @@ On iOS, [Brave](https://github.com/brave/brave-browser/releases) is my primary b
 - `Enable Global Privacy Control`: On ([GPC](https://support.mozilla.org/en-US/kb/global-privacy-control) isn't the same as [DNT](https://support.mozilla.org/en-US/kb/how-do-i-turn-do-not-track-feature) which shouldn't be used anymore - "GPC is newer and has stronger recognition in laws like the CCPA and GDPR")
 - `Block Dangerous Websites`: On
 - `Enable Screen Time`: Off
-- `Allow Privacy-Presering Product Analytics (P3A)`: Off
-- `Automtically send dialy usage ping to Brave`: Off
+- `Allow Privacy-Preserving Product Analytics (P3A)`: Off
+- `Automatically send daily usage ping to Brave`: Off
 - `Allow Brave surveys`: Off
 
 ### Rewards
@@ -58,7 +58,7 @@ Disable Brave's Web3 features if you don't use them.
 
 See [search-engine](https://noverse.dev/docs/app-guides/search-engine/).
 
-- `Standart Tab`: Custom Search Engine (`https://noai.duckduckgo.com/search?q=%s`)
+- `Standard Tab`: Custom Search Engine (`https://noai.duckduckgo.com/search?q=%s`)
 - `Private Tab`: Custom Search Engine (`https://noai.duckduckgo.com/search?q=%s`)
 - `Show Search Suggestions`: Off
 - `Show Browser Suggestions`: Off
@@ -91,7 +91,7 @@ See [search-engine](https://noverse.dev/docs/app-guides/search-engine/).
 
 ### Logins & Password
 
-Don't use the built-in password manager, use a [passowrd manager](https://noverse.dev/docs/app-guides/extensions/#password-manager-firefox---chrome) instead.
+Don't use the built-in password manager, use a [password manager](https://noverse.dev/docs/app-guides/extensions/#password-manager-firefox---chrome) instead.
 
 - `Save Logins`: Off
 

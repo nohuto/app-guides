@@ -1,6 +1,6 @@
 # Mullvad Configuration
 
-[Mullvad](https://github.com/mullvad/mullvad-browser/releases) is my primary desktop browser, it's configured by default for privacy/security/fingerprinting restistance ([hard-facts](https://mullvad.net/en/browser/hard-facts)), therefore there's not much to change (it's recommended to use the default configuration to not get unique). Read more about the Mullvad browser in their [acticles](https://mullvad.net/en/browser/articles).
+[Mullvad](https://github.com/mullvad/mullvad-browser/releases) is my primary desktop browser, it's configured by default for privacy/security/fingerprinting resistance ([hard-facts](https://mullvad.net/en/browser/hard-facts)), therefore there's not much to change (it's recommended to use the default configuration to not get unique). Read more about the Mullvad browser in their [articles](https://mullvad.net/en/browser/articles).
 
 ## [Default Compile/Preference Flags](https://mullvad.net/en/browser/hard-facts)
 
@@ -67,7 +67,7 @@ See [search-engine](https://noverse.dev/docs/app-guides/search-engine/).
   - `Always use private browsing mode`: Off
   - `Remember browsing and download history`: Off
   - `Clear history when Mullvad Browser closes`: On
-    - Borwsing & download history
+    - Browsing & download history
     - Saved form info
 - Permissions
   - `Block pop-ups and third-party redirects`: On

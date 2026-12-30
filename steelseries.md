@@ -16,7 +16,7 @@ If you only own a SteelSeries keyboard, save your configuration in an on-board p
 
 ### Notifications
 
-- `Allow deskto notifications drom Engine`: Off (preference)
+- `Allow desktop notifications from Engine`: Off (preference)
 
 ### Overlays and Notifications (Quickset)
 
@@ -28,7 +28,7 @@ If you only own a SteelSeries keyboard, save your configuration in an on-board p
 
 ### Capture and Sound
 
-- `Allow Moments to caputre while gaming`: Off
+- `Allow Moments to capture while gaming`: Off
 - `Allow Reaction Clipping`: Off
 - `Launch Moments and highlight after most recent gaming session`: Off
 

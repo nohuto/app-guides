@@ -1,6 +1,6 @@
 ﻿# Brave Configuration (Desktop)
 
-[Brave](https://github.com/brave/brave-browser/releases) is my secondary browser which I use for streaming content that requires [widevine](https://chromium.woolyss.com/#widevine) since it supports it natively.
+[Brave](https://github.com/brave/brave-browser/releases) is my secondary browser which I use for streaming content that requires [widevine](https://www.widevine.com/) since it supports it natively.
 
 ## App Settings
 
@@ -59,7 +59,7 @@ Click on the gear in a new tab to get to this part.
 - `Store contact information for future broken site reports`: Off
 - Content filtering
   - All off, I personally use uBO instead (if you would use uBO only for adding blocklists, use Brave Shields instead)
-- `Allow Facebook logins and embeded posts`: Off
+- `Allow Facebook logins and embedded posts`: Off
 - `Allow X (previously Twitter) embedded tweet`: Off
 - `Allow LinkedIn embedded posts`: Off
 
@@ -124,11 +124,11 @@ See [extensions](https://noverse.dev/docs/app-guides/extensions/).
 
 ### Autofill and passwords
 
-Don't use the built-in password manager, use a [passowrd manager extension](https://noverse.dev/docs/app-guides/extensions/#password-manager-firefox---chrome) instead.
+Don't use the built-in password manager, use a [password manager extension](https://noverse.dev/docs/app-guides/extensions/#password-manager-firefox---chrome) instead.
 
 - Password Manager
   - Settings
-    - `Offer to save paswords and passkeys`: Off
+    - `Offer to save passwords and passkeys`: Off
     - `Sign in automatically`: Off
     - `Delete all Password Manager data`: Delete data
 - Payment methods

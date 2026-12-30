@@ -16,9 +16,9 @@ I'd rather use a modified version of Discord ([Vesktop](https://github.com/Venco
 - `Allow my voice to be recorded in Clips`: Off
 - `Use data to make Discord work`: Off
 
-### Authorizied Apps
+### Authorized Apps
 
-- Deauthorize all unnneded applications (don't authorizize unknown apps)
+- Deauthorize all unneeded applications (don't authorize unknown apps)
 
 ### Notifications
 
@@ -43,7 +43,7 @@ I'd rather use a modified version of Discord ([Vesktop](https://github.com/Venco
 
 ### Accessibility
 
-- `Dispaly Name Styles`: Off
+- `Display Name Styles`: Off
 - `Enable Reduced Motion`: On
 
 ### Activity Privacy

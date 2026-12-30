@@ -45,7 +45,7 @@ Basically make sure everything in 'Settings > Application > Telemetry' is turned
 }]
 ```
 ```ts
-// It exepects a string, means 0-3 are invalid (also "0"... are)
+// It expects a string, means 0-3 are invalid (also "0"... are)
 export const enum TelemetryLevel {
 	NONE = 0, // off
 	CRASH = 1, // crash

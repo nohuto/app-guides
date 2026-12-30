@@ -12,7 +12,7 @@
    - `Hide Community Awards on my profile`: On
 - Avatar
   - `Upload your avatar`: Don't use a private picture (face etc.)
-- Privacy Setitngs
+- Privacy Settings
   - `My profile` Private
 
 - Account
@@ -57,7 +57,7 @@ Steam (top left) -> Settings.
 - Notifications
   -`Show Notification Toasts...`: Never (preference)
 - Interface
-  - `Clinet Beta Participation`: No beta chosen
+  - `Client Beta Participation`: No beta chosen
   - `Start Up Location`: Library (preference)
   - `Run Steam when my computer starts`: Off
 - Library
@@ -65,7 +65,7 @@ Steam (top left) -> Settings.
   - `Low Performance Mode`: On
   - `Disable Community Content`: On
 - Downloads
-  - `Allow downlaods during gameplay`: Off
+  - `Allow downloads during gameplay`: Off
   - `Display download rates in bits per second`: Off
 - In Game
   - `Enable the Steam Overlay while in-game`: Off (on for in-game purchases)
@@ -90,7 +90,7 @@ Library -> `<game>` -> Properties.
 
 ## Local Config Files
 
-[`Steam-Config.ps1`](https://github.com/nohuto/app-guides/blob/main/assets/Steam-Config.ps1) parses localconfig, then adds/edits the keys/blocks (a `.bak` file gets created in case you want to revert the changes). The order doesn't seem to be important means that the script adds missing keys/blocks to the buttom.
+[`Steam-Config.ps1`](https://github.com/nohuto/app-guides/blob/main/assets/Steam-Config.ps1) parses localconfig, then adds/edits the keys/blocks (a `.bak` file gets created in case you want to revert the changes). The order doesn't seem to be important means that the script adds missing keys/blocks to the bottom.
 
 You can edit the settings the script applies via `$settings`, to do so you need to know if a key is in the root block or if it's in a specific block. The script currently applies several settings which are listed in [#app-settings](https://noverse.dev/docs/app-guides/steam/#app-settings).
 

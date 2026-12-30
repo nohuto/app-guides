@@ -13,16 +13,16 @@ By default Spotify includes trackers/ads/analytics which can be blocked using a 
     - Very high: Equivalent to approximately 320kbit/s
     - Lossless: Equivalent up to 24-bit/44.1kHz FLAC
 - Display
-  - `Show anounements about new releases`: Off (personal preference)
+  - `Show announcements about new releases`: Off (personal preference)
   - `Show desktop overlay when using media keys`: Off
-  - `See what your friends are palying`: Off (personal preference)
+  - `See what your friends are playing`: Off (personal preference)
 - Social
   - Disconnect facebook
   - `Publish my new playlist on my profile`: Off
   - `Start a private session`: On (will turn off after 6H)
   - `Share my listening activity on Spotify`: Off
   - `Show my recently played artists on my public profile`: Off
-  - `Show my folower and following on my public profile`: Off
+  - `Show my follower and following on my public profile`: Off
 - Startup and window behaviour
   - `Open Spotify automatically after you log into your computer`: No
 
@@ -51,7 +51,7 @@ It's also recommended to change some settings via the browser, to do so log in a
 
 Spotify stores most desktop settings locally in the `prefs` files. Global app settings: `%APPDATA%\Spotify\prefs`, per-account settings: `%APPDATA%\Spotify\Users\<autologin.username>-user\prefs`.
 
-These settings aren't written down anywhere so I deciced to write them down to make it possible to automate the configuration.
+These settings aren't written down anywhere so I decided to write them down to make it possible to automate the configuration.
 
 See [Spotify-Config.ps1](https://github.com/nohuto/app-guides/blob/main/assets/Spotify-Config.ps1) for a possible automated configuration. You can easily modify it adding/removing lines from `$user`/`$global` using the information below.
 
